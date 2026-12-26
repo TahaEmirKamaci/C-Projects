@@ -1,0 +1,16 @@
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\bin\Debug\net11.0\NotHesaplayici.exe
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\bin\Debug\net11.0\NotHesaplayici.deps.json
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\bin\Debug\net11.0\NotHesaplayici.runtimeconfig.json
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\bin\Debug\net11.0\NotHesaplayici.runtimeconfig.dev.json
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\bin\Debug\net11.0\NotHesaplayici.dll
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\bin\Debug\net11.0\NotHesaplayici.pdb
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\obj\Debug\net11.0\NotHesaplayici.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\obj\Debug\net11.0\NotHesaplayici.AssemblyInfoInputs.cache
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\obj\Debug\net11.0\NotHesaplayici.AssemblyInfo.cs
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\obj\Debug\net11.0\NotHesaplayici.csproj.CoreCompileInputs.cache
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\obj\Debug\net11.0\NotHesaplayici.dll
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\obj\Debug\net11.0\refint\NotHesaplayici.dll
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\obj\Debug\net11.0\NotHesaplayici.pdb
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\obj\Debug\net11.0\NotHesaplayici.genruntimeconfig.cache
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\obj\Debug\net11.0\ref\NotHesaplayici.dll
+c:\Users\tahae\Desktop\c#\projeler\NotHesaplayici\obj\Debug\net11.0\NotHesap.AC5CA06F.Up2Date

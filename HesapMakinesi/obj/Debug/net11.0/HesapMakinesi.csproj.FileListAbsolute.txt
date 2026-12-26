@@ -1,0 +1,16 @@
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\bin\Debug\net11.0\HesapMakinesi.exe
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\bin\Debug\net11.0\HesapMakinesi.deps.json
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\bin\Debug\net11.0\HesapMakinesi.runtimeconfig.json
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\bin\Debug\net11.0\HesapMakinesi.runtimeconfig.dev.json
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\bin\Debug\net11.0\HesapMakinesi.dll
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\bin\Debug\net11.0\HesapMakinesi.pdb
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\obj\Debug\net11.0\HesapMakinesi.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\obj\Debug\net11.0\HesapMakinesi.AssemblyInfoInputs.cache
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\obj\Debug\net11.0\HesapMakinesi.AssemblyInfo.cs
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\obj\Debug\net11.0\HesapMakinesi.csproj.CoreCompileInputs.cache
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\obj\Debug\net11.0\HesapMakinesi.dll
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\obj\Debug\net11.0\refint\HesapMakinesi.dll
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\obj\Debug\net11.0\HesapMakinesi.pdb
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\obj\Debug\net11.0\HesapMakinesi.genruntimeconfig.cache
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\obj\Debug\net11.0\ref\HesapMakinesi.dll
+c:\Users\tahae\Desktop\c#\projeler\HesapMakinesi\obj\Debug\net11.0\HesapMak.7EBDE6E6.Up2Date

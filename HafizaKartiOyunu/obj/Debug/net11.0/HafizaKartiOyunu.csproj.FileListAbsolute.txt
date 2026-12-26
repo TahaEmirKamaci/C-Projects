@@ -1,0 +1,16 @@
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\bin\Debug\net11.0\HafizaKartiOyunu.exe
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\bin\Debug\net11.0\HafizaKartiOyunu.deps.json
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\bin\Debug\net11.0\HafizaKartiOyunu.runtimeconfig.json
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\bin\Debug\net11.0\HafizaKartiOyunu.runtimeconfig.dev.json
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\bin\Debug\net11.0\HafizaKartiOyunu.dll
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\bin\Debug\net11.0\HafizaKartiOyunu.pdb
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\obj\Debug\net11.0\HafizaKartiOyunu.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\obj\Debug\net11.0\HafizaKartiOyunu.AssemblyInfoInputs.cache
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\obj\Debug\net11.0\HafizaKartiOyunu.AssemblyInfo.cs
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\obj\Debug\net11.0\HafizaKartiOyunu.csproj.CoreCompileInputs.cache
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\obj\Debug\net11.0\HafizaKartiOyunu.dll
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\obj\Debug\net11.0\refint\HafizaKartiOyunu.dll
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\obj\Debug\net11.0\HafizaKartiOyunu.pdb
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\obj\Debug\net11.0\HafizaKartiOyunu.genruntimeconfig.cache
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\obj\Debug\net11.0\ref\HafizaKartiOyunu.dll
+c:\Users\tahae\Desktop\c#\projeler\HafizaKartiOyunu\obj\Debug\net11.0\HafizaKa.A25AAFE8.Up2Date

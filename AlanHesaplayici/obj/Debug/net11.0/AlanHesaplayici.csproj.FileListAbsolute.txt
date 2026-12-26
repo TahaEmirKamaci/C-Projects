@@ -1,0 +1,16 @@
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\bin\Debug\net11.0\AlanHesaplayici.exe
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\bin\Debug\net11.0\AlanHesaplayici.deps.json
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\bin\Debug\net11.0\AlanHesaplayici.runtimeconfig.json
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\bin\Debug\net11.0\AlanHesaplayici.runtimeconfig.dev.json
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\bin\Debug\net11.0\AlanHesaplayici.dll
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\bin\Debug\net11.0\AlanHesaplayici.pdb
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\obj\Debug\net11.0\AlanHesaplayici.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\obj\Debug\net11.0\AlanHesaplayici.AssemblyInfoInputs.cache
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\obj\Debug\net11.0\AlanHesaplayici.AssemblyInfo.cs
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\obj\Debug\net11.0\AlanHesaplayici.csproj.CoreCompileInputs.cache
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\obj\Debug\net11.0\AlanHesaplayici.dll
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\obj\Debug\net11.0\refint\AlanHesaplayici.dll
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\obj\Debug\net11.0\AlanHesaplayici.pdb
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\obj\Debug\net11.0\AlanHesaplayici.genruntimeconfig.cache
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\obj\Debug\net11.0\ref\AlanHesaplayici.dll
+c:\Users\tahae\Desktop\c#\projeler\AlanHesaplayici\obj\Debug\net11.0\AlanHesa.23B23CF3.Up2Date

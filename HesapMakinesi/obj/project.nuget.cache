@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "CnUBLR+u24Q=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\tahae\\Desktop\\csharp\\projeler\\HesapMakinesi\\HesapMakinesi.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\tahae\\.nuget\\packages\\sonaranalyzer.csharp\\10.38.0.16364\\sonaranalyzer.csharp.10.38.0.16364.nupkg.sha512"
+  ],
+  "logs": []
+}

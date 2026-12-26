@@ -1,0 +1,16 @@
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\bin\Debug\net11.0\PascalUcgeni.exe
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\bin\Debug\net11.0\PascalUcgeni.deps.json
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\bin\Debug\net11.0\PascalUcgeni.runtimeconfig.json
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\bin\Debug\net11.0\PascalUcgeni.runtimeconfig.dev.json
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\bin\Debug\net11.0\PascalUcgeni.dll
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\bin\Debug\net11.0\PascalUcgeni.pdb
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\obj\Debug\net11.0\PascalUcgeni.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\obj\Debug\net11.0\PascalUcgeni.AssemblyInfoInputs.cache
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\obj\Debug\net11.0\PascalUcgeni.AssemblyInfo.cs
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\obj\Debug\net11.0\PascalUcgeni.csproj.CoreCompileInputs.cache
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\obj\Debug\net11.0\PascalUcgeni.dll
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\obj\Debug\net11.0\refint\PascalUcgeni.dll
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\obj\Debug\net11.0\PascalUcgeni.pdb
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\obj\Debug\net11.0\PascalUcgeni.genruntimeconfig.cache
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\obj\Debug\net11.0\ref\PascalUcgeni.dll
+c:\Users\tahae\Desktop\c#\projeler\PascalUcgeni\obj\Debug\net11.0\PascalUc.BA963BA1.Up2Date
